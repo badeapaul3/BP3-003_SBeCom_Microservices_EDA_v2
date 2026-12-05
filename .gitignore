@@ -34,3 +34,4 @@ additional/**/.env
 **/data/
 /mygitkey
 /mygitkey.pub
+additional/**/.data/
